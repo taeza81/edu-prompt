@@ -1,0 +1,16 @@
+# 기본은 모두 제외하고, 아래에 적은 파일만 올린다
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/css/
+/css/*
+!/css/plan.css
+!/js/
+/js/*
+!/js/planBuilder.js
+!/js/promptGuide.js
+!/js/terms.js
+!/glossary/
+/glossary/*
+!/glossary/index.html
